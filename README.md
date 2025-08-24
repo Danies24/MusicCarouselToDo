@@ -1,6 +1,6 @@
 # 🎶✅ Pluto Money RN Assignment – Dan
 
-## 👋 Welcome
+## 👋 Welcome All, Warm Greetings from DAN .
 
 This repo contains **three polished React Native implementations** built for the **Pluto Money RN Assignment**:
 
@@ -87,13 +87,7 @@ index.tsx # Music carousel styles
 /toDoList
 index.tsx # To-do list styles
 
-/assets # Images etc.
-
-yaml
-Copy
-Edit
-
----
+## /assets # Images etc.
 
 ## ▶️ Getting Started
 
@@ -102,19 +96,25 @@ Edit
 ```bash
 git clone https://github.com/<your-username>/pluto-money-rn-assignment.git
 cd pluto-money-rn-assignment
-2. Install dependencies
-bash
-Copy
-Edit
-npm install
-3. Run the app
-bash
-Copy
-Edit
-npm start
+
+2. Install dependencies - npm install
+3. Run the app - npm start
+
 Press i → open in iOS Simulator
-
 Press a → open in Android Emulator
-
 Or scan the QR with Expo Go
+
 ```
+
+## 🎥 Demo Videos
+
+Here are the recorded demos of each task:
+
+- 🎵 **Music Carousel**  
+  [▶️ Watch Demo](https://github.com/Danies24/MusicCarouselToDo/raw/main/assets/demoVideo/Music%20carousel.webm)
+
+- ✅ **To-Do List**  
+  [▶️ Watch Demo](https://github.com/Danies24/MusicCarouselToDo/raw/main/assets/demoVideo/To%20Do%20List.webm)
+
+- 🔀 **Toggle Layout (Both Music & To-Do)**  
+  [▶️ Watch Demo](https://github.com/Danies24/MusicCarouselToDo/raw/main/assets/demoVideo/Both%20-%20Music%20Carousel%2C%20To%20Do%20List.webm)
